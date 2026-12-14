@@ -89,7 +89,7 @@ Exit codes:
 - `0` = success
 - `1` = condition failed
 - `2` = invalid argument
-- `0-255` = if `--mask` is specified with no other args
+- `0-31` = normalized mask when `--mask` is the only argument
 
 ## Build
 

@@ -17,11 +17,7 @@ git push origin main
 git push origin v1.0.0
 ```
 
-3. Create the GitHub release:
-
-```sh
-gh release create v1.0.0 --title "v1.0.0" --notes-file CHANGELOG.md
-```
+3. Confirm that the GitHub Actions release workflow completed. A push of a `v*` tag triggers it. The workflow builds the CLI and creates the GitHub release with notes from `CHANGELOG.md`; it does not upload the binary.
 
 ## Notes
 
